@@ -1,0 +1,130 @@
+{
+    "Books": [
+        {
+            "Book ID": "B-YF1RW",
+            "Book Name": "GOT",
+            "Author Name": "DILIP",
+            "Title Name": "SEREIS 2",
+            "Copies": 40,
+            "Availability": 40,
+            "Add On": "15-01-2026 22:39:59"
+        },
+        {
+            "Book ID": "B-DPS5W",
+            "Book Name": "NIGHT MARE",
+            "Author Name": "AYUSH KUMAR",
+            "Title Name": "SERIES 2",
+            "Copies": 10,
+            "Availability": 10,
+            "Add On": "16-01-2026 09:23:44"
+        },
+        {
+            "Book ID": "B-KLJUU",
+            "Book Name": "THE LIFE OF SACRIFICATION",
+            "Author Name": "HEMANT AGRAWAL",
+            "Title Name": "SERIES 3",
+            "Copies": 50,
+            "Availability": 50,
+            "Add On": "16-01-2026 09:24:22"
+        },
+        {
+            "Book ID": "B-HPYIS",
+            "Book Name": "JUNGLE BOOK",
+            "Author Name": "KARAN GUPTA",
+            "Title Name": "SERIES 4",
+            "Copies": 30,
+            "Availability": 30,
+            "Add On": "16-01-2026 09:28:34"
+        },
+        {
+            "Book ID": "B-JYTRL",
+            "Book Name": "LEARNING IS MY HOBBY",
+            "Author Name": "NIDHI",
+            "Title Name": "SERIES 5",
+            "Copies": 50,
+            "Availability": 50,
+            "Add On": "19-01-2026 09:10:41"
+        },
+        {
+            "Book ID": "B-OS4LD",
+            "Book Name": "GAME OF THORNES",
+            "Author Name": "DEV SHARMA",
+            "Title Name": "SERIES ",
+            "Copies": 50,
+            "Availability": 50,
+            "Add On": "19-01-2026 10:07:00"
+        },
+        {
+            "Book ID": "B-IO2JW",
+            "Book Name": "LIFE OF GAMING",
+            "Author Name": "RAISTAR",
+            "Title Name": "SERIES 20",
+            "Copies": 40,
+            "Availability": 40,
+            "Add On": "19-01-2026 10:17:21"
+        },
+        {
+            "Book ID": "B-2J9UM",
+            "Book Name": "KAUSHIK BIOGRAPHY",
+            "Author Name": "KAUSHIK",
+            "Title Name": "SERIES 20",
+            "Copies": 20,
+            "Availability": 19,
+            "Add On": "19-01-2026 10:28:56"
+        },
+        {
+            "Book ID": "B-FPTN7",
+            "Book Name": "KHUSI",
+            "Author Name": "MY JOURNEY",
+            "Title Name": "SERIES -1",
+            "Copies": 20,
+            "Availability": 20,
+            "Add On": "19-01-2026 10:35:27"
+        }
+    ],
+    "Members": [
+        {
+            "Member ID": "M-BNZUY",
+            "Member Name": "DILIP",
+            "Join Date": "16-01-2026 08:55:07",
+            "Borrowed Books": [
+                {
+                    "Book ID": "B-2J9UM",
+                    "Book Name": "KAUSHIK BIOGRAPHY"
+                }
+            ]
+        },
+        {
+            "Member ID": "M-KSWW1",
+            "Member Name": "VIKASH RAJPUT",
+            "Join Date": "19-01-2026 10:07:13",
+            "Borrowed Books": []
+        },
+        {
+            "Member ID": "M-9MM68",
+            "Member Name": "SHIV ",
+            "Join Date": "19-01-2026 10:18:02",
+            "Borrowed Books": []
+        },
+        {
+            "Member ID": "M-1P02C",
+            "Member Name": "KHUSI",
+            "Join Date": "19-01-2026 10:35:35",
+            "Borrowed Books": []
+        }
+    ],
+    "Message": [
+        {
+            "Member ID": "M-BNZUY",
+            "Member Name": "DILIP",
+            "Message": "THIS IS MY MESSAGE TO LIBRARY MANAGEMNT TO ADD BOOKS.",
+            "Date": "19-01-2026 10:34:52"
+        },
+        {
+            "Member ID": "M-1P02C",
+            "Member Name": "KHUSI",
+            "Message": "NOTHING TO LEAVE",
+            "Date": "19-01-2026 10:38:28"
+        }
+    ]
+}
